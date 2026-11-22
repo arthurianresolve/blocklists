@@ -112,13 +112,19 @@ The 64 MB choice is based on displayed retained-file sizes, not a measured brows
 
 ## Expanded-view follow-up, 16 November 2026
 
-The current list contains **213 rules** after adding `nym2-ib.adnxs.com`.
+That update brought the list to **213 rules** after adding `nym2-ib.adnxs.com`.
 
 With the viewer cap raised, reviewed the complete currently displayed daily logs from midnight through approximately 10:25 Local on 16 November: 30,410 QNAME records and 845 distinct normalised names on dns1, and 29,681 records and 677 distinct names on dns3. Combined: 60,091 records and 1,057 distinct names, without deduplicating records across servers. Neither displayed daily log contained the truncation marker. These are complete views of the files at capture time, not the rest of the unfinished day or every retained daily file.
 
 `nym2-ib.adnxs.com` appeared in dns3's log at 07:56:28 Local. It was also present in the earlier domain statistics, so this corrects a curation omission rather than a hostname discoverable only after increasing the cap. Its advertising role is inferred from the existing `adnxs.com` category and Microsoft's documented `{DATACENTER}-ib.adnxs.com` endpoint pattern: [Xandr integration FAQ](https://learn.microsoft.com/en-us/xandr/supply-partners/faq-integration-process). Blocking suitability remains a curation judgement; no application regression test was performed.
 
 Validated the single-rule addition, unchanged existing entries, 213 unique rules, base-domain ordering, and absence of parent/child redundancy. No broader vendor-parent rule was added.
+
+## LG webOS privacy additions, 22 November 2026
+
+The list contains **216 rules** after adding three exact LG webOS hostnames. Community research associates `de.ad.lgsmartad.com` with advertising, `prov-lg.alphonso.tv` with viewing recognition setup, and `eic.cdpbeacon.lgtvcommon.com` with a regional tracking beacon. [webOS 22 blocklist notes](https://github.com/TheBlockList/Blocklist/blob/master/LG-SmartTV) · [ACR provisioning research](https://github.com/rorygallagher2024/glasshouse/blob/main/docs/ACR.md) · [LG DNS capture methodology](https://github.com/furkan-bayrak/lg-tv-blocklist/blob/main/docs/methodology.md)
+
+These additions came from an endpoint review. Device-level compatibility is unverified. Check streaming, the LG app store and firmware updates on the TV after enabling the rules.
 
 ## Technitium format and optimisation
 
@@ -133,7 +139,7 @@ Optimisation here means a small, deduplicated, non-redundant observed-domain lis
 
 ## Limitations and maintenance
 
-This is an observed-traffic selection, not a comprehensive malware feed or a complete replacement for maintained upstream lists. It overlaps existing subscriptions, so adding it alongside those lists may add little effective coverage.
+This list combines observed traffic with reviewed endpoints. It overlaps existing subscriptions, so adding it alongside those lists may add little effective coverage.
 
 Some analytics and diagnostic endpoints support optional application features. Ad links, attribution, embedded widgets, reporting or crash diagnostics may stop working. No application regression test or live installation was performed.
 

@@ -1,13 +1,13 @@
 # Technitium DNS Server blocklist
-# Updated: 2026-11-16
+# Updated: 2026-11-22
 # Sources: dns1.macarthur.systems and dns3.macarthur.systems
-# Scope: current per-node last-day statistics and available query/text log views;
-# plus historical weekly statistics and complete uploaded 2026-10-24 logs.
+# Scope: per-node last-day statistics and available query/text log views;
+# historical weekly statistics, complete uploaded 2026-10-24 logs, and reviewed LG webOS endpoints.
 # Curated selection, not an exhaustive malicious-domain classification.
 # Format: one lowercase domain per line; entries also block child domains.
 # Sorted alphabetically by base domain, then by full hostname within each group.
 # Deduplicated; redundant observed child entries removed.
-# Domains: 213
+# Domains: 216
 # See README.md for selection policy, limitations, and installation.
 
 gcdn.2mdn.net
@@ -31,6 +31,7 @@ direct.adsrvr.org
 js.adsrvr.org
 match.adsrvr.org
 openads-cdn.adsrvr.org
+prov-lg.alphonso.tv
 aax-eu.amazon-adsystem.com
 aax-events-cell02-cf.eu-central.3px.axp.amazon-adsystem.com
 aax-events-cell02-cf.eu-west.ono.axp.amazon-adsystem.com
@@ -151,6 +152,8 @@ config.inmobi.com
 sync.inmobi.com
 telemetry.sdk.inmobi.com
 unif-id.ssp.inmobi.com
+de.ad.lgsmartad.com
+eic.cdpbeacon.lgtvcommon.com
 snap.licdn.com
 px.ads.linkedin.com
 browser.pipe.aria.microsoft.com

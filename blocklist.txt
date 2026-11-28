@@ -1,13 +1,13 @@
 # Technitium DNS Server blocklist
-# Updated: 2026-11-22
+# Updated: 2026-11-28
 # Sources: dns1.macarthur.systems and dns3.macarthur.systems
-# Scope: per-node last-day statistics and available query/text log views;
+# Scope: per-node query logs for 27-28 November, earlier statistics and log reviews;
 # historical weekly statistics, complete uploaded 2026-10-24 logs, and reviewed LG webOS endpoints.
 # Curated selection, not an exhaustive malicious-domain classification.
 # Format: one lowercase domain per line; entries also block child domains.
 # Sorted alphabetically by base domain, then by full hostname within each group.
 # Deduplicated; redundant observed child entries removed.
-# Domains: 216
+# Domains: 229
 # See README.md for selection policy, limitations, and installation.
 
 gcdn.2mdn.net
@@ -20,6 +20,7 @@ c1.adform.net
 cm.adform.net
 s2.adform.net
 track.adform.net
+zne2-ib.adnxs-simple.com
 acdn.adnxs.com
 cdn.adnxs.com
 ib.adnxs.com
@@ -31,6 +32,7 @@ direct.adsrvr.org
 js.adsrvr.org
 match.adsrvr.org
 openads-cdn.adsrvr.org
+ads.adthrive.com
 prov-lg.alphonso.tv
 aax-eu.amazon-adsystem.com
 aax-events-cell02-cf.eu-central.3px.axp.amazon-adsystem.com
@@ -49,6 +51,7 @@ mdtb-cf-2.ads.aps.amazon-adsystem.com
 mdtb-cf-3.ads.aps.amazon-adsystem.com
 s.amazon-adsystem.com
 web.ads.aps.amazon-adsystem.com
+api.eu.amplitude.com
 api2.amplitude.com
 app-measurement.com
 in.appcenter.ms
@@ -74,11 +77,15 @@ rt.applvn.com
 9m71lc.launches.appsflyersdk.com
 buftpt.cdn-settings.appsflyersdk.com
 enhdjn-cdn-settings.appsflyersdk.com
+enhdjn.cdn-settings.appsflyersdk.com
+fmrqkz-cdn-settings.appsflyersdk.com
 ft74xq.cdn-settings.appsflyersdk.com
 ft74xq.inapps.appsflyersdk.com
 h9xj3a.cdn-settings.appsflyersdk.com
 h9xj3a.inapps.appsflyersdk.com
 nqwfg9-cdn-settings.appsflyersdk.com
+nqwfg9-inapps.appsflyersdk.com
+pi6zts-launches.appsflyersdk.com
 pjgiyz.cdn-settings.appsflyersdk.com
 pjgiyz.launches.appsflyersdk.com
 qbixbh.cdn-settings.appsflyersdk.com
@@ -99,8 +106,10 @@ htlb.casalemedia.com
 ssum-sec.casalemedia.com
 static.chartbeat.com
 ping.chartbeat.net
+e.clarity.ms
 f.clarity.ms
 j.clarity.ms
+p.clarity.ms
 t.clarity.ms
 www.clarity.ms
 static.cloudflareinsights.com
@@ -125,6 +134,7 @@ adobedc.demdex.net
 dpm.demdex.net
 8468614.fls.doubleclick.net
 8889855.fls.doubleclick.net
+9323659.fls.doubleclick.net
 ad.doubleclick.net
 bid.g.doubleclick.net
 cm.g.doubleclick.net
@@ -195,6 +205,7 @@ error-tracking.reddit.com
 pixel-config.reddit.com
 w3-reporting-nel.reddit.com
 w3-reporting.reddit.com
+ads.revjet.com
 eus.rubiconproject.com
 fastlane.rubiconproject.com
 pixel.rubiconproject.com
@@ -204,6 +215,7 @@ token.rubiconproject.com
 census-app.scorecardresearch.com
 sb.scorecardresearch.com
 cdn-settings.segment.com
+api.segment.io
 apps.smartadserver.com
 prg.smartadserver.com
 ssb-global.smartadserver.com
@@ -224,5 +236,6 @@ gateway.unityads.unity3d.com
 config.ads.vungle.com
 logs.ads.vungle.com
 intake-analytics.wikimedia.org
+pixel.wp.com
 ad.yieldlab.net
 counts.yieldlab.net

@@ -122,9 +122,28 @@ Validated the single-rule addition, unchanged existing entries, 213 unique rules
 
 ## LG webOS privacy additions, 22 November 2026
 
-The list contains **216 rules** after adding three exact LG webOS hostnames. Community research associates `de.ad.lgsmartad.com` with advertising, `prov-lg.alphonso.tv` with viewing recognition setup, and `eic.cdpbeacon.lgtvcommon.com` with a regional tracking beacon. [webOS 22 blocklist notes](https://github.com/TheBlockList/Blocklist/blob/master/LG-SmartTV) · [ACR provisioning research](https://github.com/rorygallagher2024/glasshouse/blob/main/docs/ACR.md) · [LG DNS capture methodology](https://github.com/furkan-bayrak/lg-tv-blocklist/blob/main/docs/methodology.md)
+The list reached **216 rules** after adding three exact LG webOS hostnames. Community research associates `de.ad.lgsmartad.com` with advertising, `prov-lg.alphonso.tv` with viewing recognition setup, and `eic.cdpbeacon.lgtvcommon.com` with a regional tracking beacon. [webOS 22 blocklist notes](https://github.com/TheBlockList/Blocklist/blob/master/LG-SmartTV) · [ACR provisioning research](https://github.com/rorygallagher2024/glasshouse/blob/main/docs/ACR.md) · [LG DNS capture methodology](https://github.com/furkan-bayrak/lg-tv-blocklist/blob/main/docs/methodology.md)
 
 These additions came from an endpoint review. Device-level compatibility is unverified. Check streaming, the LG app store and firmware updates on the TV after enabling the rules.
+
+## DNS log review, 28 November 2026
+
+Added 13 observed hostnames, bringing the list from 216 to **229 rules**. The review covered the closed 27 November log and the available 28 November log through approximately 02:29 server local time on each node.
+
+| Query records | dns1 | dns3 |
+| --- | ---: | ---: |
+| 27 November | 81,114 | 28,474 |
+| 28 November, partial | 11,531 | 1,311 |
+
+The counts include retries and overlap between nodes. The rules below use the exact names found in the logs.
+
+| Observed hostnames | Basis for selection |
+| --- | --- |
+| `ads.adthrive.com`, `ads.revjet.com` | Raptive ad loader and RevJet click tracking. [Raptive installation guide](https://help.raptive.com/hc/en-us/articles/44700192266651-Self-Install-Overview-Non-WordPress-sites) · [Google certified click trackers](https://support.google.com/google-ads/answer/13707634?hl=en) |
+| `api.eu.amplitude.com`, `api.segment.io`, `pixel.wp.com` | Analytics event ingestion and WordPress.com site statistics. [Amplitude HTTP API](https://amplitude.com/docs/apis/analytics/http-v2) · [Segment Tracking API](https://www.twilio.com/docs/segment/connections/sources/catalog/libraries/server/http-api) · [WordPress.com staff explanation](https://wordpress.com/forums/topic/pixel-wp-com/) |
+| `e.clarity.ms`, `p.clarity.ms` | Both match Microsoft's documented single-letter Clarity endpoint pattern. [Clarity endpoint policy](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-csp) |
+| `9323659.fls.doubleclick.net`, `zne2-ib.adnxs-simple.com` | The first matches Google's Floodlight tag format. Microsoft documents the second host's base domain for cookie-free advertising placements. [Floodlight tags](https://support.google.com/campaignmanager/answer/2823450?hl=en) · [Xandr placement tags](https://learn.microsoft.com/en-us/xandr/monetize/export-placement-tags) |
+| `enhdjn.cdn-settings.appsflyersdk.com`, `fmrqkz-cdn-settings.appsflyersdk.com`, `nqwfg9-inapps.appsflyersdk.com`, `pi6zts-launches.appsflyersdk.com` | [Inference] These names match the AppsFlyer SDK configuration, in-app event and launch patterns already curated in this list. DNS logs establish the hostname lookup only. [AppsFlyer SDK troubleshooting](https://dev.appsflyer.com/hc/docs/troubleshooting-android-7) |
 
 ## Technitium format and optimisation
 

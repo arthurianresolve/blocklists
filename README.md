@@ -145,6 +145,21 @@ The counts include retries and overlap between nodes. The rules below use the ex
 | `9323659.fls.doubleclick.net`, `zne2-ib.adnxs-simple.com` | The first matches Google's Floodlight tag format. Microsoft documents the second host's base domain for cookie-free advertising placements. [Floodlight tags](https://support.google.com/campaignmanager/answer/2823450?hl=en) · [Xandr placement tags](https://learn.microsoft.com/en-us/xandr/monetize/export-placement-tags) |
 | `enhdjn.cdn-settings.appsflyersdk.com`, `fmrqkz-cdn-settings.appsflyersdk.com`, `nqwfg9-inapps.appsflyersdk.com`, `pi6zts-launches.appsflyersdk.com` | [Inference] These names match the AppsFlyer SDK configuration, in-app event and launch patterns already curated in this list. DNS logs establish the hostname lookup only. [AppsFlyer SDK troubleshooting](https://dev.appsflyer.com/hc/docs/troubleshooting-android-7) |
 
+## DNS log review, 14 December 2026
+
+Added **23 observed hostnames** for a total of **252 rules**. The two nodes recorded 178,267 queries across the closed logs for 11–13 December and the partial logs through approximately 11:19 local time on 14 December. This count includes retries and overlap between nodes.
+
+| Observed hosts | Selection evidence |
+| --- | --- |
+| `lgelectronics.122.2o7.net`, `logs1412.xiti.com` | [Adobe SiteCatalyst collection pattern](https://blog.adobe.com/en/publish/2009/07/22/measuring-mobile-user-actions-in-sitecatalyst) and [XiTi analytics pixel](https://whogetsmydata.com/website/hachette-vins.com) |
+| `ad.360yield.com`, `hb.adscale.de`, `insight.adsrvr.org` | [Improve Digital bidding adapter](https://github.com/prebid/Prebid.js/blob/master/modules/improvedigitalBidAdapter.js), [Adscale bidding traffic](https://whogetsmydata.com/scan/156939) and [The Trade Desk universal pixel](https://open.thetradedesk.com/provider/docsApp/GuidesProvider/data/doc/TrackingTagsUniversalPixel) |
+| `fmrqkz-launches.appsflyersdk.com`, `pi6zts-cdn-settings.appsflyersdk.com` | [Inference] The prefixes and labels match previously reviewed [AppsFlyer SDK](https://dev.appsflyer.com/hc/docs/troubleshooting-android) launch and configuration patterns. |
+| `g.clarity.ms`, `js-eu1.hs-analytics.net` | [Microsoft Clarity endpoint pattern](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-csp) and [HubSpot analytics scripts](https://knowledge.hubspot.com/domains-and-urls/ssl-and-domain-security-in-hubspot) |
+| `de.info.lgsmartad.com`, `eic.ads.lgtvcommon.com` | [Inference] Community projects associate these names with webOS advertising. Device compatibility is unverified. [CleanYourTV](https://lasharor.github.io/cleanyourtv-WebOS/debloat/) · [LG TV list](https://github.com/furkan-bayrak/lg-tv-blocklist/blob/main/lists/safe-domains.txt) |
+| `bam.eu01.nr-data.net` | [New Relic browser monitoring](https://docs.newrelic.com/docs/browser/new-relic-browser/getting-started/compatibility-requirements-browser-monitoring/) |
+| `o137163.ingest.sentry.io`, `o167200.ingest.sentry.io`, `o23229.ingest.sentry.io`, `o33249.ingest.sentry.io`, `o33249.ingest.us.sentry.io`, `o49196.ingest.us.sentry.io`, `o74102.ingest.sentry.io` | These hosts match [Sentry ingestion endpoints](https://sentry.io/changelog/ingestion-ip-addresses-are-changing/). Blocking them can reduce diagnostic reporting. |
+| `ads.smartstream.tv`, `ads.stickyadstv.com`, `at.teads.tv`, `sync.teads.tv` | Independent browser captures show [video ad requests](https://whogetsmydata.com/website/phonostar.de), [user matching](https://whogetsmydata.com/scan/127643), [Teads analytics](https://whogetsmydata.com/scan/137747) and [synchronisation pixels](https://whogetsmydata.com/scan/129349). |
+
 ## Technitium format and optimisation
 
 blocklist.txt uses ASCII lowercase domain names, one per line, LF line endings and hash comments. No IP-address prefixes, regular expressions or browser-specific filter options are required.

@@ -1,18 +1,20 @@
 # Technitium DNS Server blocklist
-# Updated: 2026-11-28
+# Updated: 2026-12-14
 # Sources: dns1.macarthur.systems and dns3.macarthur.systems
-# Scope: per-node query logs for 27-28 November, earlier statistics and log reviews;
+# Scope: per-node query logs for 11-14 December 2026, earlier statistics and log reviews;
 # historical weekly statistics, complete uploaded 2026-10-24 logs, and reviewed LG webOS endpoints.
 # Curated selection, not an exhaustive malicious-domain classification.
 # Format: one lowercase domain per line; entries also block child domains.
 # Sorted alphabetically by base domain, then by full hostname within each group.
 # Deduplicated; redundant observed child entries removed.
-# Domains: 229
+# Domains: 252
 # See README.md for selection policy, limitations, and installation.
 
 gcdn.2mdn.net
 s0.2mdn.net
 s1.2mdn.net
+lgelectronics.122.2o7.net
+ad.360yield.com
 eb2.3lift.com
 tlx.3lift.com
 adx.adform.net
@@ -28,7 +30,9 @@ nym2-ib.adnxs.com
 zne1-ib.adnxs.com
 zne2-ib.adnxs.com
 static.ads-twitter.com
+hb.adscale.de
 direct.adsrvr.org
+insight.adsrvr.org
 js.adsrvr.org
 match.adsrvr.org
 openads-cdn.adsrvr.org
@@ -79,12 +83,14 @@ buftpt.cdn-settings.appsflyersdk.com
 enhdjn-cdn-settings.appsflyersdk.com
 enhdjn.cdn-settings.appsflyersdk.com
 fmrqkz-cdn-settings.appsflyersdk.com
+fmrqkz-launches.appsflyersdk.com
 ft74xq.cdn-settings.appsflyersdk.com
 ft74xq.inapps.appsflyersdk.com
 h9xj3a.cdn-settings.appsflyersdk.com
 h9xj3a.inapps.appsflyersdk.com
 nqwfg9-cdn-settings.appsflyersdk.com
 nqwfg9-inapps.appsflyersdk.com
+pi6zts-cdn-settings.appsflyersdk.com
 pi6zts-launches.appsflyersdk.com
 pjgiyz.cdn-settings.appsflyersdk.com
 pjgiyz.launches.appsflyersdk.com
@@ -108,6 +114,7 @@ static.chartbeat.com
 ping.chartbeat.net
 e.clarity.ms
 f.clarity.ms
+g.clarity.ms
 j.clarity.ms
 p.clarity.ms
 t.clarity.ms
@@ -157,12 +164,15 @@ tpc.googlesyndication.com
 www.googletagmanager.com
 www.googletagservices.com
 static.hotjar.com
+js-eu1.hs-analytics.net
 id5-sync.com
 config.inmobi.com
 sync.inmobi.com
 telemetry.sdk.inmobi.com
 unif-id.ssp.inmobi.com
 de.ad.lgsmartad.com
+de.info.lgsmartad.com
+eic.ads.lgtvcommon.com
 eic.cdpbeacon.lgtvcommon.com
 snap.licdn.com
 px.ads.linkedin.com
@@ -173,6 +183,7 @@ analytics-tcp.mintegral.net
 pok.mintegral.net
 api.mixpanel.com
 cdn.mouseflow.com
+bam.eu01.nr-data.net
 bam.nr-data.net
 adobe.tt.omtrdc.net
 aldisued.d3.sc.omtrdc.net
@@ -216,17 +227,28 @@ census-app.scorecardresearch.com
 sb.scorecardresearch.com
 cdn-settings.segment.com
 api.segment.io
+o137163.ingest.sentry.io
+o167200.ingest.sentry.io
+o23229.ingest.sentry.io
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
+o49196.ingest.us.sentry.io
+o74102.ingest.sentry.io
 apps.smartadserver.com
 prg.smartadserver.com
 ssb-global.smartadserver.com
 ssbsync-global.smartadserver.com
 ssbsync.smartadserver.com
+ads.smartstream.tv
+ads.stickyadstv.com
 cdn.taboola.com
 images-dup-c.taboola.com
 images.taboola.com
 sync.taboola.com
 trc-events.taboola.com
 trc.taboola.com
+at.teads.tv
+sync.teads.tv
 analytics.tiktok.com
 analytics.twitter.com
 ae.iads.unity3d.com
@@ -237,5 +259,6 @@ config.ads.vungle.com
 logs.ads.vungle.com
 intake-analytics.wikimedia.org
 pixel.wp.com
+logs1412.xiti.com
 ad.yieldlab.net
 counts.yieldlab.net
